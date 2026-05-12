@@ -1,5 +1,11 @@
 # DataTruth - AI-Powered Analytics SaaS Platform
 
+## Feature on:
+
+<a href="https://superml.dev/tools/superml-datatruth" target="_blank" rel="noopener noreferrer">
+  <img src="https://superml.dev/api/badge/superml-datatruth.svg" alt="Superml DataTruth listed on SuperML" width="210" height="44" />
+</a>
+
 **Transform your data into insights with natural language queries**
 
 DataTruth is an enterprise-grade analytics platform that enables anyone to query databases using plain English. No SQL knowledge required—just ask questions and get instant, accurate answers with beautiful visualizations.
